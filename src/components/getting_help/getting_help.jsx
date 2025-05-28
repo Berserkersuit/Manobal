@@ -12,32 +12,32 @@ const Help = () => {
             <div className="wrapper" id='help-wrapper'>
                         <div className="text" id='help-text'>
                             <h1>Getting Help</h1>
-                            <p>I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I’m a great place for you to tell a story and let your users know a little more about you.</p>
+                            <p>You don’t have to face things alone. Whether you're struggling with emotions, relationships, or life changes, support is available. Below are some common concerns I help clients work through with care and compassion.</p>
                         </div>
                     <div className='balls'>
                         <div className='ball-elements'>
                             <img src={Ellipse1} alt="Ellipse 1"/>
-                            <p>Anxiety</p>
+                            <p>Relationship challenges</p>
                         </div>
                         <div className='ball-elements'>
                             <img src={Ellipse2} alt="Ellipse 2" />
-                            <p>Self Esteem</p>
+                            <p>Ongoing mental health recovery</p>
                         </div>
                         <div className='ball-elements'>
                             <img src={Ellipse3} alt="Ellipse 3" />
-                            <p>Depression</p>
+                            <p>Cultural identity</p>
                         </div>
                         <div className='ball-elements' id='ball-four'>
                             <img src={Ellipse4} alt="Ellipse 4" />
-                            <p>Hungry</p>
+                            <p>Grief and loss</p>
                         </div>
                         <div className='ball-elements'>
                             <img src={Ellipse5} alt="Ellipse 5" />
-                            <p>Stress</p>
+                            <p>Life Transitions</p>
                         </div>
                     </div>
                     <div className='read-more' id='help-read-more'>
-                        <button><p>More Resources</p></button>
+                        <button><p></p></button>
                     </div>
             </div>
         </>

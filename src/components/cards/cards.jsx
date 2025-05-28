@@ -14,10 +14,10 @@ const Cards = () => {
                             <h1>1.</h1>
                         </div>
                         <div className="heading">
-                            <h2>Individual Services</h2>
+                            <h2>Cognitive Behaviourial Therapy (CBT)</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>CBT helps you recognize negative thought patterns and shift them toward healthier, more balanced thinking and behavior.</p>
                         </div>
                         <div className="btn">
                             <button><p>Read More</p></button>
@@ -30,10 +30,10 @@ const Cards = () => {
                             <h1>2.</h1>
                         </div>
                         <div className="heading">
-                            <h2>Couples Services</h2>
+                            <h2>Dialectical Behaviour Therapy (DBT)</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>DBT offers tools for managing intense emotions, building mindfulness, and creating healthier ways to relate and cope.</p>
                         </div>
                         <div className="btn">
                             <button><p>Read More</p></button>
@@ -46,10 +46,10 @@ const Cards = () => {
                             <h1>3.</h1>
                         </div>
                         <div className="heading">
-                            <h2>Sex Consultation</h2>
+                            <h2>Solution - Focused Therapy</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>This practical approach focuses on your strengths and helps you take clear, positive steps toward meaningful change.</p>
                         </div>
                         <div className="btn">
                             <button><p>Read More</p></button>
@@ -62,10 +62,10 @@ const Cards = () => {
                             <h1>4.</h1>
                         </div>
                         <div className="heading">
-                            <h2>Family Services</h2>
+                            <h2>Strength - Based Approaches</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>We focus on what’s strong, not what’s wrong—tapping into your inner strengths to support growth and resilience.</p>
                         </div>
                         <div className="btn">
                             <button><p>Read More</p></button>
@@ -80,7 +80,7 @@ const Cards = () => {
                             <h2>My Approach</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>My approach to therapy is trauma-informed, culturally sensitive, and person-centred. I see you as a whole person — not a diagnosis or a problem to fix. Every session is shaped by your story, your pace, and what matters most to you.</p>
                         </div>
                         <div className="btn">
                             <Link to='/my-approach'>
@@ -98,7 +98,9 @@ const Cards = () => {
                             <h2>About me</h2>
                         </div>
                         <div className="desc">
-                            <p>I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                            <p>
+                            Hi, I’m Chanchal. I’m a registered counsellor, a passionate mental health advocate, and a proud cavoodle mum. My dog, Pasha, is not only my little shadow but also my emotional support and the absolute love of my life.
+                            </p>
                         </div>
                         <div className="btn">
                             <Link to='/about-me'>

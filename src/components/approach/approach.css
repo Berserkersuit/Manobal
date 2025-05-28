@@ -1,4 +1,5 @@
 #approach-wrapper {
+    margin: 0px;
     padding: 20px;
     text-align: center;
     background-color: #EFF6FF;
@@ -15,4 +16,8 @@
 #approach-info p {
     margin: 5vh 0vw;
     line-height: 35px;
+}
+
+#ul{
+    flex-direction: column;
 }

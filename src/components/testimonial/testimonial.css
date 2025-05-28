@@ -21,6 +21,10 @@
     margin: 5vh;
 }
 
+#testimonials-info h2 {
+    padding: 0vh 5vw;
+}
+
 @media screen and (max-width: 425px) {
     #testimonials-info {
         margin: 5vh;

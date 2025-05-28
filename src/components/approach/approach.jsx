@@ -7,7 +7,27 @@ const Approach = () => {
             <div className='wrapper' id='approach-wrapper'>
                 <div className='text' id='approach-info'>
                         <h1>My Approach</h1>
-                        <p>I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.<br></br>This is a great space to write long text about your company and your services. You can use this space to go into a little more detail about your company. Talk about your team and what services you provide. Tell your visitors the story of how you came up with the idea for your business and what makes you different from your competitors. Make your company stand out and show your visitors who you are.<br></br>At Wix we’re passionate about making templates that allow you to build fabulous websites and it’s all thanks to the support and feedback from users like you! Keep up to date with New Releases and what’s Coming Soon in Wix ellaneous in Support. Feel free to tell us what you think and give us feedback in the Wix Forum. If you’d like to benefit from a professional designer’s touch, head to the Wix Arena and connect with one of our Wix Pro designers. Or if you need more help you can simply type your questions into the Support Forum and get instant answers. To keep up to date with everything Wix, including tips and things we think are cool, just head to the Wix Blog!</p>
+                        <p>My approach to therapy is <strong> trauma-informed </strong> ,  <strong> culturally sensitive </strong>, and <strong> person-centred </strong> . I see you as a whole person — not a diagnosis or a problem to fix. Every session is shaped by your story, your pace, and what matters most to you. <br/>
+                        I draw from several evidence-based therapies, including: <br />
+                        •	Cognitive Behavioural Therapy (CBT) <br />
+                        •	Dialectical Behaviour Therapy (DBT) <br />
+                        •	Solution-Focused Therapy <br />
+                        •	Strength-Based Approaches <br />
+                        These methods help us build insight, develop coping tools, and support emotional healing. They are always adapted to suit your needs, your culture, and your lived experience. <br />
+                        Whether you're dealing with anxiety, loss, identity shifts, relationship stress, or life transitions, I will walk alongside you with care and curiosity. If you also need help with practical challenges, I can support you there too.
+                        <br />
+                        <h1> Who I Work With </h1>
+                        I support people across many life situations. Some of the common areas I work with include:
+                        •	Anxiety and depression <br />
+                        •	Grief and loss <br />
+                        •	Relationship challenges and family dynamics <br />
+                        •	Borderline Personality Disorder (BPD) <br />
+                        •	Cultural identity and belonging <br />
+                        •	Moving abroad and adapting to a new culture <br />
+                        •	Academic, work, and life transitions <br />
+                        •	Ongoing mental health recovery and psychosocial support <br />
+                        Not sure where your experience fits in? That’s okay. You don’t need a label to start therapy. You just need a space to explore what’s going on for you.
+                    </p>
                 </div>
             </div>
         </>

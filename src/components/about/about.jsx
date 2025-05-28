@@ -1,5 +1,6 @@
 import React from 'react'
 import './about.css'
+import Photo from '../../assets/chanchal.png'
 
 const About = () => {
     return (
@@ -7,7 +8,35 @@ const About = () => {
             <div className='wrapper' id='about-wrapper'>
                 <div className='text' id='about-info'>
                         <h1>About me</h1>
-                        <p>I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.<br></br>This is a great space to write long text about your company and your services. You can use this space to go into a little more detail about your company. Talk about your team and what services you provide. Tell your visitors the story of how you came up with the idea for your business and what makes you different from your competitors. Make your company stand out and show your visitors who you are.<br></br>At Wix we’re passionate about making templates that allow you to build fabulous websites and it’s all thanks to the support and feedback from users like you! Keep up to date with New Releases and what’s Coming Soon in Wix ellaneous in Support. Feel free to tell us what you think and give us feedback in the Wix Forum. If you’d like to benefit from a professional designer’s touch, head to the Wix Arena and connect with one of our Wix Pro designers. Or if you need more help you can simply type your questions into the Support Forum and get instant answers. To keep up to date with everything Wix, including tips and things we think are cool, just head to the Wix Blog!</p>
+                        <img src= {Photo} alt="Chanchal Dhakal" id='picture' />
+                        <p>
+                            Hi, I’m Chanchal. I’m a registered counsellor, a passionate mental health advocate, and a proud cavoodle mum. My dog, Pasha, is not only my little shadow but also my emotional support and the absolute love of my life.<br/>
+                            Therapy with me is human, honest, and grounded in connection. I believe in creating a space where you feel supported, understood, and never judged. My work is rooted in empathy, cultural sensitivity, and a deep respect for your unique story.<br/>
+                            <h1> My Experience </h1>
+                            I hold a postgraduate degree in counselling and have supported people from a wide range of backgrounds. My professional journey has allowed me to work in diverse roles, including:
+                            <br/>
+                            <dl>
+                                <dt> <strong> Lifeline Australia </strong> </dt>
+                                <dd>Volunteering as a Digital Crisis Supporter, I provided emotional support to people during some of their most difficult moments.</dd>
+                            </dl>
+                            <br/>
+                            <dl>
+                                <dt> <strong> TAFE NSW – Adult English and Migration Program </strong> </dt>
+                                <dd>I supported newly arrived migrants with language skills and emotional adjustment as they began building their lives in Australia.</dd>
+                            </dl>
+                            <br/>
+                            <dl>
+                                <dt> <strong> University of Wollongong </strong> </dt>
+                                <dd>As an international student mentor, I helped students navigate the challenges of living, studying, and adapting to a new culture.</dd>
+                            </dl>
+                            <br/>
+                            <dl>
+                                <dt> <strong> One Door Mental Health </strong> </dt>
+                                <dd>In my current role, I provide psychosocial support to people living with complex mental health challenges. This includes emotional support and practical help with housing, community connection, daily routines, and goal setting.</dd>
+                            </dl>
+                            <br/>
+                            My work goes beyond traditional counselling. Sometimes healing also involves solving real-life problems, and I’m here to support you with both.
+                        </p>
                 </div>
             </div>
         </>

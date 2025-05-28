@@ -34,7 +34,7 @@
     margin: 5vh 0vw;
 }
 
-@media screen and (max-width: 425px) {
+@media screen and (max-width: 620px) {
     #help-text {
         margin: 10vh 5vw;
     }
